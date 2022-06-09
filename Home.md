@@ -1,11 +1,3 @@
-Pollinator Pathway Admin application:
-Web application tool for Pollinator Pathways admins to manage administration tasks.
--Create New Admins
--Update Existing Admin
--Delete Admin.
-Also manages Pollinator Pathway new members by :
--Create New Member profile
--Update Existing Member Profile
--Delete Member Profile
--Approve Members Uploaded Images.
--Expose an API for client apps to upload images.
+Pollinator Pathway NW Admins:
+Pollinator Pathways is an organization in the United States which allows users to upload their gardens, plantings, farms, and more in order to create a pollination pathway for bees. By creating these pollination pathways, Pollinator Pathway is not only helping local, and country-wide bees thrive, it also helps the environment, and individuals who are growing any type of plant that can be pollinated. 
+Pollinator Pathway NW Admins is a web application which allows administrators to manage data received from the Android and IOS mobile app, or the website. The web application is built through ASP.NET Core using the MVC model. This web application is still under development. To find out more about Pollinator Pathway NW Admins, please visit the other pages of this wiki.
